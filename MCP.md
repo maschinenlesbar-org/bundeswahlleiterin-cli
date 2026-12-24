@@ -132,7 +132,7 @@ its end, where the reason is).
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/bundeswahlleiterin-cli/blob/main/LICENSING.md)).
 Data: Die Bundeswahlleiterin publishes it under the Datenlizenz Deutschland – Namensnennung 2.0:
 name the source ("Quelle: Die Bundeswahlleiterin, Wiesbaden 2025") and say so if you changed the
